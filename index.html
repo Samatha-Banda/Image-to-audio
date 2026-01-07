@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image to Speech Reader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📸 Image to Speech Reader</h1>
+
+  <label for="language">Select Language:</label>
+  <select id="language">
+    <option value="eng" data-voice="en-US">English</option>
+    <option value="hin" data-voice="hi-IN">Hindi</option>
+    <option value="tel" data-voice="te-IN">Telugu</option>
+  </select>
+
+  <br><br>
+  <input type="file" id="upload" accept="image/*">
+
+  <div>
+    <img id="preview" src="" alt="Image Preview">
+  </div>
+
+  <div id="text-output">Extracted text will appear here...</div>
+
+  <button id="speakBtn">🔊 Speak</button>
+
+  <!-- Tesseract.js Library -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
